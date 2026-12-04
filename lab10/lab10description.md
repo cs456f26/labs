@@ -1,4 +1,4 @@
-# Lab09 RAM with a handshake protocol
+# Lab10 RAM with a handshake protocol
 As demonstrated in a previous lab, RAM is a memory block accessed by
 supplying an address to the RAM along with a write line and a clock signal. The data can either be written or read.
 This data can be accessed by supplying an address to the RAM; after some time, the RAM will output the 
@@ -23,16 +23,17 @@ a control register for a device or the output of a device communicating with the
 Submit a pdf with the following: 
 1) (2 pts) the verilog module for your asynchronous RAM
 2) (2 pts) the testbench you are using to create a timing diagram
-3) (4 pts) a timing diagram for a read, write, read to the RAM, showing the correct output
-4) (10 pts) At some point today, please bring me your suitcase with your PYNQ board and
-   your combination lock for your team showing me all parts are still there with a description
+3) (4 pts) a timing diagram for a write, read, write, read to the RAM, showing the correct output
+4) (5 pts) At some point today, please bring me your suitcase with your PYNQ board
+   for your team showing me all parts are still there with a description
    on paper in the box with the state of the board. Mention if the lights are sometimes dim or
    and other problems you may be having with the board. This will be a
    separate grade that will not be dropped in the project portion of your grade. Easy points!
+5) (5 pts) Include in your lab write up the notes that are on the piece of paper in your box.
 
 ## A Data Memory Circuit Design
 
-![CPU-RAM](../lab09/CPU-RAM.png)
+![CPU-RAM](../lab10/CPU-RAM.png)
 
 ## A Verilog Module
 Note that a RAM is most easily organized as a two-dimensional net to make indexing easier. 
